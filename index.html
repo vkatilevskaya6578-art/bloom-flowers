@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="BLOOM FLOWERS — демонстрационный сайт цветочного бутика с каталогом и корзиной.">
+<title>BLOOM FLOWERS — Цветочная студия</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="header"><div class="wrap navigation">
+<a class="brand" href="#home" aria-label="BLOOM FLOWERS — главная"><span>BLOOM</span><small>F L O W E R S</small></a>
+<nav aria-label="Основная навигация"><a href="#catalog">Букеты</a><a href="#about">О студии</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a></nav>
+<button id="open-cart" class="cart-button" type="button" aria-label="Открыть корзину">Корзина <span id="cart-count">0</span></button>
+</div></header>
+<main id="home">
+<section class="hero">
+<div class="hero-copy"><p class="eyebrow">ЦВЕТОЧНАЯ СТУДИЯ</p><h1>Цветы, которые<br> <em>говорят за вас.</em></h1><p class="lead">Нежные букеты для особенных людей и маленьких радостей каждого дня.</p><a class="button" href="#catalog">Выбрать букет <span>↗</span></a><p class="hero-caption">С любовью к каждому лепестку.</p></div>
+<div class="hero-photo photo tile-0" role="img" aria-label="Букет роз и пионов в керамической вазе"></div>
+</section>
+<section class="benefits" aria-label="Преимущества"><div class="wrap benefits-inner"><span>✿ &nbsp; Авторские композиции</span><span>✿ &nbsp; Сезонные цветы</span><span>✿ &nbsp; Забота о деталях</span></div></section>
+<section class="section wrap" id="catalog">
+<div class="section-heading"><div><p class="eyebrow">КОЛЛЕКЦИЯ</p><h2>Выберите <em>свой букет</em></h2></div><p>Для признаний, благодарности и просто так.</p></div>
+<div class="filters" aria-label="Категории букетов">
+<button type="button" class="filter active" data-filter="all" aria-pressed="true">Все букеты</button><button type="button" class="filter" data-filter="roses" aria-pressed="false">Розы</button><button type="button" class="filter" data-filter="season" aria-pressed="false">Сезонные</button><button type="button" class="filter" data-filter="mix" aria-pressed="false">Авторские</button>
+</div>
+<div class="products">
+<article class="product" data-category="roses"><div class="photo tile-1" role="img" aria-label="Букет розовых садовых роз"></div><div class="product-body"><p class="product-category">РОЗЫ</p><h3>Розовый шёпот</h3><p>Нежные садовые розы в кремовой упаковке.</p><div class="product-bottom"><strong>3 490 ₽</strong><button class="add" type="button" data-id="pink" aria-label="Добавить Розовый шёпот в корзину">В корзину +</button></div></div></article>
+<article class="product" data-category="roses"><div class="photo tile-2" role="img" aria-label="Букет белых роз с эвкалиптом"></div><div class="product-body"><p class="product-category">РОЗЫ</p><h3>Белое облако</h3><p>Белые розы и воздушная зелень эвкалипта.</p><div class="product-bottom"><strong>4 290 ₽</strong><button class="add" type="button" data-id="white" aria-label="Добавить Белое облако в корзину">В корзину +</button></div></div></article>
+<article class="product" data-category="season"><div class="photo tile-3" role="img" aria-label="Букет тюльпанов и сиреневых цветов"></div><div class="product-body"><p class="product-category">СЕЗОННЫЕ</p><h3>Весеннее утро</h3><p>Тюльпаны и лёгкие сезонные оттенки.</p><div class="product-bottom"><strong>2 790 ₽</strong><button class="add" type="button" data-id="spring" aria-label="Добавить Весеннее утро в корзину">В корзину +</button></div></div></article>
+<article class="product" data-category="mix"><div class="photo tile-4" role="img" aria-label="Розово-белая композиция с гортензиями"></div><div class="product-body"><p class="product-category">АВТОРСКИЕ</p><h3>Тихая нежность</h3><p>Гортензии, пудровые цветы и свежая зелень.</p><div class="product-bottom"><strong>5 490 ₽</strong><button class="add" type="button" data-id="tender" aria-label="Добавить Тихая нежность в корзину">В корзину +</button></div></div></article>
+</div>
+<p class="demo-note">Букеты и цены представлены для демонстрации.</p>
+<p id="notification" class="notification" role="status" aria-live="polite"></p>
+</section>
+<section class="about" id="about"><div class="photo tile-5 about-photo" role="img" aria-label="Светлый интерьер цветочной студии"></div><div class="about-copy"><p class="eyebrow">О НАС</p><h2>Больше, чем <em>просто цветы.</em></h2><p>BLOOM FLOWERS — концепция уютного цветочного пространства, где каждая композиция рассказывает свою историю.</p><p>Мы вдохновляемся природой, меняющимися сезонами и красотой простых моментов.</p><a href="#catalog" class="text-link">Посмотреть коллекцию ↗</a></div></section>
+<section id="delivery" class="section wrap delivery"><p class="eyebrow">КАК ЭТО РАБОТАЕТ</p><h2>Три шага <em>к радости</em></h2><div class="steps"><article><span>01</span><h3>Выберите букет</h3><p>Найдите композицию в каталоге и добавьте её в корзину.</p></article><article><span>02</span><h3>Укажите детали</h3><p>Выберите самовывоз или доставку в демонстрационной корзине.</p></article><article><span>03</span><h3>Проверьте заказ</h3><p>Посмотрите итоговую сумму. Реальный заказ не отправляется.</p></article></div></section>
+<section class="contact" id="contacts"><div class="wrap contact-inner"><div><p class="eyebrow">НА СВЯЗИ</p><h2>Для ваших <em>особенных моментов.</em></h2></div><div><p>Ежедневно: 09:00–21:00</p><p>+7 (000) 000-00-00</p><p class="demo-note">Демонстрационные контакты</p><a class="button" href="#catalog">Выбрать букет ↗</a></div></div></section>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="#home"><span>BLOOM</span><small>F L O W E R S</small></a><p>Демонстрационный проект для портфолио · Изображения созданы ИИ</p><a href="#home">Наверх ↑</a></div></footer>
+<dialog id="cart-dialog" aria-labelledby="cart-title"><div class="cart-inner"><div class="cart-header"><h2 id="cart-title">Ваша корзина</h2><button class="close" id="close-cart" type="button" aria-label="Закрыть корзину">×</button></div><div id="cart-items"></div><div id="checkout"><label class="delivery-label">Способ получения<select id="shipping"><option value="0">Самовывоз — бесплатно</option><option value="350">Доставка — 350 ₽</option></select></label><div class="total"><span>Итого</span><strong id="cart-total" aria-live="polite">0 ₽</strong></div><button id="order" class="button order" type="button">Проверить заказ ↗</button><p class="demo-note">Демо-корзина: оплата и отправка заказа не выполняются. Персональные данные не нужны.</p></div><p id="order-status" role="status" aria-live="polite"></p></div></dialog>
+</body></html>
